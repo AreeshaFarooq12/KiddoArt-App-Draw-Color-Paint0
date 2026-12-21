@@ -7,7 +7,8 @@ import 'package:flutter/cupertino.dart';
 /// password of project KiddoArt App= z&)F84S5a(C(@s5areesha
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
-  if (SupabaseConfig.isConfigured) {
+  if (SupabaseConfig
+      .isConfigured) {
     await Supabase.initialize(
       url: 'https://jndwcawrmyjoucgvisrb.supabase.co',
       anonKey: 'sb_publishable_dYREF4ID4N_krH343TZ9OQ_EzW_xBLq',
